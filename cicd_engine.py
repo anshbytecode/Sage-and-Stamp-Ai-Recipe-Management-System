@@ -7,6 +7,7 @@ Runs live automated pipeline stages:
 3. Machine Learning Model Verification (TF-IDF, Naive Bayes, K-Means)
 4. RAG Vector Store & Citation Integrity
 5. MCP (Model Context Protocol) Tool Execution Validation
+
 6. Production Health Check & WSGI Readiness
 """
 import time
