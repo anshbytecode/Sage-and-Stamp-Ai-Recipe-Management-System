@@ -48,9 +48,11 @@ class GenerativeAIEngine:
             title = "Paneer Tikka Karahi" if "chili" in str(ings_lower) or "pepper" in str(ings_lower) else "Shahi Paneer Dum"
             cuisine = "North Indian" if cuisine_pref == "Any" else cuisine_pref
             calories = 440
+            
         elif any("lentil" in x or "dal" in x or "chana" in x or "chickpea" in x for x in ings_lower):
             title = "Tadka Dal Panchmel" if "dal" in str(ings_lower) else "Amritsari Chole Pindi"
             cuisine = "North Indian"
+            
             calories = 330
         elif any("rice" in x or "basmati" in x for x in ings_lower):
             title = "Fragrant Zafrani Dum Pulao"
@@ -62,6 +64,7 @@ class GenerativeAIEngine:
             calories = 310
         elif any("mushroom" in x for x in ings_lower):
             title = "Mushroom Matar Malai"
+            
             cuisine = "North Indian"
             calories = 290
         elif any("chicken" in x for x in ings_lower):
