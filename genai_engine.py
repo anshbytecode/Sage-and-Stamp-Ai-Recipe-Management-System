@@ -20,15 +20,18 @@ class GenerativeAIEngine:
 
     def generate_recipe_from_ingredients(self, ingredients_input: str, cuisine_pref: str = "Any", dietary_pref: str = "Any", cooking_time: str = "30 mins"):
         """
+        
         Generates a rich, authentic recipe from pantry ingredients, tailored to preferences.
         """
         # Validate input
         is_safe, msg = db.check_dietary_compliance(ingredients_input, ingredients_input)
         if not is_safe:
+            
             return {"error": msg}
 
         ings = [i.strip() for i in ingredients_input.split(",") if i.strip()]
         if not ings:
+            
             ings = ["paneer", "tomatoes", "garam masala", "ginger", "garlic"]
 
         ings_lower = [i.lower() for i in ings]
