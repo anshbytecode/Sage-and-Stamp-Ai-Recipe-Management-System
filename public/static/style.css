@@ -66,6 +66,7 @@ h1, h2, h3, h4, .display-font {
 .site-container {
     max-width: 1140px;
     margin: 0 auto;
+   
     padding: 0 24px 80px;
 }
 
@@ -75,6 +76,7 @@ h1, h2, h3, h4, .display-font {
 .top-header {
     background: #FAF6ED;
     border-bottom: 1.5px solid var(--border-color);
+   
     padding: 16px 0 12px;
 }
 .header-content {
