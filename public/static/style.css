@@ -9,6 +9,7 @@
 
 :root {
     --bg-main: #F4EFE3;
+   
     --bg-card: #FAF6ED;
     --bg-card-subtle: #F9F6EE;
     --ink-dark: #23221B;
@@ -42,8 +43,10 @@
 * { box-sizing: border-box; }
 
 body {
+   
     margin: 0;
     background-color: var(--bg-main);
+   
     background-image: radial-gradient(circle at 1px 1px, rgba(35, 34, 27, 0.04) 1px, transparent 0);
     background-size: 20px 20px;
     color: var(--ink-dark);
