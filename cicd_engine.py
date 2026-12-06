@@ -21,10 +21,7 @@ from agent_engine import execute_mcp_tool
 
 
 class CICDPipelineEngine:
-    
     def __init__(self):
-        
-        
         self.build_counter = 42
         
 
