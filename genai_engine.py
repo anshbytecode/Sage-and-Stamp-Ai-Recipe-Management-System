@@ -38,6 +38,7 @@ class GenerativeAIEngine:
 
         # Determine best dish concept
         title = "Artisan Spiced Medley"
+        
         cuisine = cuisine_pref if cuisine_pref != "Any" else "North Indian"
         calories = 380
         prep = 15
@@ -50,6 +51,7 @@ class GenerativeAIEngine:
             calories = 440
             
         elif any("lentil" in x or "dal" in x or "chana" in x or "chickpea" in x for x in ings_lower):
+            
             title = "Tadka Dal Panchmel" if "dal" in str(ings_lower) else "Amritsari Chole Pindi"
             cuisine = "North Indian"
             
