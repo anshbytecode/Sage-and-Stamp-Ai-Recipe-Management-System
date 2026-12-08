@@ -6,6 +6,7 @@ Features:
 - Recipe document extraction (pypdf + fallback)
 - Text chunking with overlap and page/section tracking
 - Vector Embeddings & Vector Database with cosine similarity retrieval
+
 - Context-based answers with source references & highlighted citations
 """
 import os
@@ -25,11 +26,14 @@ except ImportError:
 # Storage directory for uploaded and sample cookbooks
 COOKBOOK_DIR = os.path.join(os.path.dirname(__file__), "data", "cookbooks")
 
+
 if os.environ.get("VERCEL") or (os.name != "nt" and not os.access(os.path.dirname(COOKBOOK_DIR) or ".", os.W_OK)):
     TMP_COOKBOOK = "/tmp/cookbooks"
     try:
         os.makedirs(TMP_COOKBOOK, exist_ok=True)
+        
         if os.path.exists(COOKBOOK_DIR):
+            
             import shutil
             for fn in os.listdir(COOKBOOK_DIR):
                 
