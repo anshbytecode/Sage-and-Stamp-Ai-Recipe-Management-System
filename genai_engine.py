@@ -9,7 +9,9 @@ Generative AI capabilities for Sage & Stamp – Advanced AI Edition:
 """
 import os
 import re
+
 import random
+
 import database as db
 
 
@@ -25,8 +27,8 @@ class GenerativeAIEngine:
         """
         # Validate input
         is_safe, msg = db.check_dietary_compliance(ingredients_input, ingredients_input)
+        
         if not is_safe:
-            
             return {"error": msg}
 
         ings = [i.strip() for i in ingredients_input.split(",") if i.strip()]
