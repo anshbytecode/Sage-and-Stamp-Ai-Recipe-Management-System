@@ -41,7 +41,9 @@ class GenerativeAIEngine:
         # Determine best dish concept
         title = "Artisan Spiced Medley"
         
+        
         cuisine = cuisine_pref if cuisine_pref != "Any" else "North Indian"
+        
         calories = 380
         prep = 15
         cook = 20
