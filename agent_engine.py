@@ -32,8 +32,10 @@ MCP_TOOLS_SPEC = [
         }
     },
     {
+        
         "name": "mcp_allergy_scanner",
         "description": "Scans ingredient lists for food allergens and verifies India dietary compliance.",
+        
         "input_schema": {
             "type": "object",
             "properties": {
@@ -47,6 +49,7 @@ MCP_TOOLS_SPEC = [
         "name": "mcp_unit_converter",
         "description": "Converts culinary measurements (grams, cups, tablespoons, milliliters).",
         "input_schema": {
+            
             "type": "object",
             
             "properties": {
