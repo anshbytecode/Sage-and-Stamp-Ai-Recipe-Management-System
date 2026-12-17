@@ -27,7 +27,9 @@ MCP_TOOLS_SPEC = [
             "type": "object",
             "properties": {
                 "dish_name": {"type": "string"},
+                
                 "ingredients": {"type": "array", "items": {"type": "string"}},
+                
                 "servings": {"type": "integer", "default": 4}
             },
             "required": ["dish_name", "ingredients"]
