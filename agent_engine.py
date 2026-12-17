@@ -11,7 +11,9 @@ Includes:
 """
 import json
 import random
+
 from datetime import datetime
+
 import database as db
 
 from ml_engine import engine
