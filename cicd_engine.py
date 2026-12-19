@@ -42,7 +42,9 @@ class CICDPipelineEngine:
             try:
                 with open(os.path.join(os.path.dirname(__file__), f), "r", encoding="utf-8") as source:
                     compile(source.read(), f, "exec")
+                    
             except Exception as e:
+                
                 syntax_ok = False
                 break
         t_stage1 = round((time.time() - t0) * 1000, 1)
