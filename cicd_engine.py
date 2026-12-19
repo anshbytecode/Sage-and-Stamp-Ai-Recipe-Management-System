@@ -47,8 +47,10 @@ class CICDPipelineEngine:
                 break
         t_stage1 = round((time.time() - t0) * 1000, 1)
         stages.append({
+            
             "step": 1,
             "name": "Code Quality & Static Syntax Audit",
+            
             "status": "PASSED" if syntax_ok else "FAILED",
             "duration_ms": t_stage1,
             "log": f"Verified AST compilation across {len(py_files)} Python source modules. 0 syntax errors.",
