@@ -22,12 +22,14 @@ from agent_engine import execute_mcp_tool
 
 class CICDPipelineEngine:
     def __init__(self):
+        
         self.build_counter = 42
         
 
     def run_pipeline(self):
         start_total = time.time()
         self.build_counter += 1
+        
         build_id = f"BUILD-2026-{self.build_counter:03d}"
         stages = []
 
@@ -35,6 +37,7 @@ class CICDPipelineEngine:
         t0 = time.time()
         py_files = ["app.py", "database.py", "ml_engine.py", "genai_engine.py", "rag_engine.py", "agent_engine.py", "vision_engine.py"]
         syntax_ok = True
+        
         for f in py_files:
             try:
                 with open(os.path.join(os.path.dirname(__file__), f), "r", encoding="utf-8") as source:
