@@ -24,6 +24,7 @@ if os.environ.get("VERCEL") or (os.name != "nt" and not os.access(os.path.dirnam
   
     TMP_DIR = "/tmp"
     TMP_DB = os.path.join(TMP_DIR, "recipes.db")
+  
     if os.path.exists(DB_PATH) and not os.path.exists(TMP_DB):
         try:
             os.makedirs(TMP_DIR, exist_ok=True)
