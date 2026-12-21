@@ -10,6 +10,7 @@ Features:
 import sqlite3
 import os
 
+
 import re
 from datetime import datetime
 
@@ -20,6 +21,7 @@ DB_PATH = os.path.join(os.path.dirname(__file__), "data", "recipes.db")
 # Vercel Serverless environment fallback: copy pre-seeded SQLite DB to /tmp if read-only
 if os.environ.get("VERCEL") or (os.name != "nt" and not os.access(os.path.dirname(DB_PATH) or ".", os.W_OK)):
     import shutil
+  
     TMP_DIR = "/tmp"
     TMP_DB = os.path.join(TMP_DIR, "recipes.db")
     if os.path.exists(DB_PATH) and not os.path.exists(TMP_DB):
