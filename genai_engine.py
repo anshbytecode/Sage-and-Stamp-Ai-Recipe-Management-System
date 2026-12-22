@@ -9,14 +9,13 @@ Generative AI capabilities for Sage & Stamp – Advanced AI Edition:
 """
 import os
 import re
-
 import random
 
 import database as db
 
-
 class GenerativeAIEngine:
     def __init__(self):
+        
         
         # Cultural safety check: enforce zero beef / pork / steak
         pass
