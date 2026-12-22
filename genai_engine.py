@@ -14,9 +14,8 @@ import random
 import database as db
 
 class GenerativeAIEngine:
+    
     def __init__(self):
-        
-        
         # Cultural safety check: enforce zero beef / pork / steak
         pass
 
