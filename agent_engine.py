@@ -10,6 +10,7 @@ Includes:
 6. MCP (Model Context Protocol) Tools & Simulation - Standardized tool calls and schemas
 """
 import json
+
 import random
 
 from datetime import datetime
