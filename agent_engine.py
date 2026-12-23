@@ -18,6 +18,7 @@ import database as db
 
 from ml_engine import engine
 MCP_TOOLS_SPEC = [
+    
     {
         "name": "mcp_nutrition_calculator",
         
@@ -38,10 +39,13 @@ MCP_TOOLS_SPEC = [
     {
         
         "name": "mcp_allergy_scanner",
+        
         "description": "Scans ingredient lists for food allergens and verifies India dietary compliance.",
         
         "input_schema": {
+            
             "type": "object",
+            
             "properties": {
                 "ingredients": {"type": "string"}
             },
