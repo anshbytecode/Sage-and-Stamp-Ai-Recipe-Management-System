@@ -13,9 +13,11 @@ import database as db
 
 
 AISLE_MAPPINGS = {
+    
     "Fresh Produce & Herbs": [
         "tomato", "onion", "garlic", "ginger", "spinach", "potato", "cauliflower",
         "coriander", "mint", "lemon", "lime", "cucumber", "avocado", "bell pepper",
+        
         "chili", "peas", "carrots", "eggplant", "zucchini", "basil", "mushrooms", "curry leaves"
     ],
     "Dairy & Refrigerated": [
@@ -88,6 +90,7 @@ class GroceryAssistant:
         return "1 standard pack / to taste"
 
     def generate_shopping_list(self, recipe_ids: list, pantry_inventory: str = ""):
+        
         """
         Takes recipe IDs, cross-references with pantry text, and returns categorized missing grocery items.
         """
