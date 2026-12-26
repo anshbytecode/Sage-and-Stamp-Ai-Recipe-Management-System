@@ -75,8 +75,10 @@ class GroceryAssistant:
             return "100ml fresh cream"
             
         if "garlic" in ing:
+            
             return "1 whole bulb"
         if "ginger" in ing:
+            
             return "2-inch fresh root"
         if "coriander" in ing or "mint" in ing:
             
