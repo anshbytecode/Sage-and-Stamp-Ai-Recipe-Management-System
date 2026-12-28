@@ -125,6 +125,7 @@ def execute_mcp_tool(tool_name: str, arguments: dict):
         }
     elif tool_name == "mcp_unit_converter":
         amt = arguments.get("amount", 1)
+        
         from_u = arguments.get("from_unit", "cup").lower()
         to_u = arguments.get("to_unit", "grams").lower()
         # approximate conversion for cooking
