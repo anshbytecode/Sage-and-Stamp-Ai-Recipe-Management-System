@@ -20,6 +20,7 @@ import database as db
 from ml_engine import engine
 MCP_TOOLS_SPEC = [
     
+    
     {
         "name": "mcp_nutrition_calculator",
         
